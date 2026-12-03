@@ -140,3 +140,4 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | Turing Post | https://www.turingpost.com/ | Articles and guides on ML, LLMs, agents and AI infrastructure, plus a weekly news digest. | 115,000+ subscribers |  |
 | The Sequence | https://thesequence.substack.com/ | ML and AI digest by Jesus Rodriguez with technical explainers, research summaries and weekly news. | 168,000+ subscribers |  |
 | Deep Learning Weekly | https://www.deeplearningweekly.com/ | Weekly roundup of deep learning papers, tools and industry news. | 252,000+ subscribers |  |
+| The AI Engineer | https://theaiengineer.substack.com | Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals. | 28,000+ subscribers | https://tally.so/r/VL4qBj |
