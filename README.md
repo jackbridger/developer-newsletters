@@ -140,3 +140,5 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | Turing Post | https://www.turingpost.com/ | Articles and guides on ML, LLMs, agents and AI infrastructure, plus a weekly news digest. | 115,000+ subscribers |  |
 | The Sequence | https://thesequence.substack.com/ | ML and AI digest by Jesus Rodriguez with technical explainers, research summaries and weekly news. | 168,000+ subscribers |  |
 | Deep Learning Weekly | https://www.deeplearningweekly.com/ | Weekly roundup of deep learning papers, tools and industry news. | 252,000+ subscribers |  |
+
+| Python Trending Weekly | https://weekly.pythoncat.top | A weekly newsletter in Chinese curating Python & AI articles, tutorials, open-source projects, tools, podcasts and videos from 400+ sources. | 4700+ |  |
