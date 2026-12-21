@@ -111,7 +111,7 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | Refactoring | https://refactoring.fm/ | Weekly deep dives on engineering management and making your engineering team ship faster. Written by Luca Rossi. | 173,000+ subscribers | POA - matteo@refactoring.club |
 | Chain of Thought | https://newsletter.chainofthought.show/ | Weekly AI infrastructure and engineering strategy insights for engineering leaders. Companion to the Chain of Thought podcast. | 1000+ subscribers | https://sponsor.chainofthought.show |
 | La semana PHP | https://www.lasemanaphp.com/ | A free weekly newsletter in Spanish about PHP, Laravel, Symfony, WordPress and Drupal. Hand-picked links with a short note on why each one is worth reading. Every Tuesday since 2018. | 1,000+ | |
-| Latent Space | https://www.latent.space/ | Essays, podcast and AI news for AI engineers building with LLMs and agents. |  |  |
+| Latent Space | https://www.latent.space/ | Essays, podcast and AI news for AI engineers building with LLMs and agents. |  | [Sponsorship inquiries](https://www.latent.space/about) |
 | Simon Willison's Newsletter | https://simonw.substack.com/ | Simon Willison on LLMs, web engineering, open source, Python, SQLite and Datasette. | 75,000+ subscribers |  |
 | Ahead of AI | https://magazine.sebastianraschka.com/ | Sebastian Raschka on machine learning and LLMs: explainers, research roundups and from-scratch coding guides. | 231,000+ subscribers |  |
 | Elevate | https://addyo.substack.com/ | Addy Osmani on AI-assisted software engineering, coding agents and engineering effectiveness. | 47,000+ subscribers |  |
@@ -134,7 +134,7 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | tl;dr sec | https://tldrsec.com/ | Weekly security digest by Clint Gibler: tools, talks and resources, with a focus on AI and cloud security. | 90,000+ subscribers |  |
 | DevOps'ish | https://devopsish.com/ | Weekly digest of cloud native, DevOps and open source news by Chris Short. | 7,000+ subscribers | https://devopsish.com/sponsor/ |
 | Learn Kubernetes Weekly | https://kube.today/learn-kubernetes-weekly | Weekly Kubernetes articles, tutorials, tools, jobs and events. | 77,000 subscribers | https://learnkube.com/sponsorships |
-| Data Engineering Weekly | https://www.dataengineeringweekly.com/ | Weekly data engineering news, links and essays by Ananth Packkildurai. |  |  |
+| Data Engineering Weekly | https://www.dataengineeringweekly.com/ | Weekly data engineering news, links and essays by Ananth Packkildurai. |  | [Sponsored example in issue 279](https://www.dataengineeringweekly.com/p/data-engineering-weekly-279) · [Sponsor history](https://b2binfluencer.marketing/newsletters/data-engineering-weekly/) |
 | Deep (Learning) Focus | https://cameronrwolfe.substack.com/ | Long-form technical explainers on deep learning and LLM research by Cameron R. Wolfe. | 79,000+ subscribers |  |
 | LLM Watch | https://www.llmwatch.com/ | Weekly digest of LLM and AI agent research papers, explained for practitioners, by Pascal Biese. | 51,000+ subscribers |  |
 | Turing Post | https://www.turingpost.com/ | Articles and guides on ML, LLMs, agents and AI infrastructure, plus a weekly news digest. | 115,000+ subscribers |  |
