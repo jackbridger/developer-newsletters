@@ -125,6 +125,7 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | The Overflow | https://stackoverflow.blog/newsletter/ | Weekly newsletter from Stack Overflow with curated questions, blog posts and links. |  | https://stackoverflow.co/advertising/ |
 | This Week in Rust | https://this-week-in-rust.org/ | Weekly roundup of Rust news, events, learning resources and community updates. |  |  |
 | This Week in Rails | https://world.hey.com/this.week.in.rails | Weekly summary of recent commits and pull requests to the Rails framework. |  |  |
+| RailsRevelry | https://railsrevelry.substack.com/ | Fortnightly deep dives into Rails internals, Active Record, background jobs and database concurrency, with runnable examples. |  |  |
 | Django News | https://django-news.com/ | Weekly Django news, articles, projects and releases, curated by Jeff Triplett and Will Vincent. |  |  |
 | Awesome Python Weekly | https://python.libhunt.com/newsletter | Weekly digest of popular Python news, articles and open-source projects. | 15,000+ subscribers | https://python.libhunt.com/advertise |
 | PHP Weekly | https://www.phpweekly.com/ | Weekly hand-curated roundup of PHP articles, tutorials, podcasts, news and packages. |  |  |
