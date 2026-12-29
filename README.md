@@ -1,4 +1,4 @@
-## A list of 132 developer newsletters + how to sponsor them 
+## A list of 133 developer newsletters + how to sponsor them 
         
 Please feel free to make any additions or improvements here. 
 
@@ -140,3 +140,4 @@ Also available in [a Notion table](https://www.notion.so/bitreach/Developer-News
 | Turing Post | https://www.turingpost.com/ | Articles and guides on ML, LLMs, agents and AI infrastructure, plus a weekly news digest. | 115,000+ subscribers |  |
 | The Sequence | https://thesequence.substack.com/ | ML and AI digest by Jesus Rodriguez with technical explainers, research summaries and weekly news. | 168,000+ subscribers |  |
 | Deep Learning Weekly | https://www.deeplearningweekly.com/ | Weekly roundup of deep learning papers, tools and industry news. | 252,000+ subscribers |  |
+| ShipyKit Blog | https://shipykit.com/blog | Real backend failures, from public incidents at Okta, GitLab and Equifax to the webhook and quota bugs that hit apps after launch, each with the fix and the test that proves it. |  |  |
